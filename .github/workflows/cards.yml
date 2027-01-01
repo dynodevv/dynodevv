@@ -1,0 +1,56 @@
+name: refresh profile cards
+
+on:
+  # refresh every day
+  schedule:
+    - cron: "0 0 * * *"
+
+  # allows to manually run the job at any time
+  workflow_dispatch:
+
+  # regenerate whenever the card builder or its fonts change
+  push:
+    branches:
+      - main
+    paths:
+      - "tools/build_cards.py"
+      - "tools/fonts/**"
+      - ".github/workflows/cards.yml"
+      - "assets/whoami.svg"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: build profile cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/build_cards.py
+
+      - name: commit refreshed cards
+        run: |
+          if [ -z "$(git status --porcelain -- assets/whoami.svg assets/projects.svg assets/now.svg)" ]; then
+            echo "Cards are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/whoami.svg assets/projects.svg assets/now.svg
+          git commit -m "chore: refresh profile cards"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
