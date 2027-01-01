@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-labelledby="cardTitle cardDesc">
 <title id="cardTitle">dyno@dynoPC ~ % cat /etc/now</title>
-<desc id="cardDesc">Latest commit from each of my most recently active public repositories: BOOM: Release v0.2.0 (be9239c); superdario: Add single-file WebAssembly build with browser saves (45be47c); budapestboardsim: Update README with safety advice and description clarification (2501891); liquidnote: fix(compile): add isDark to ToolbarGlassButton and BlockGlassButton scopes (613ad9f); mercury: fix: resolve compilation errors in CI build (36f9a36)</desc>
+<desc id="cardDesc">Latest commit from each of my most recently active public repositories: dynodevv: Rebuild profile README with terminal cards and auto-updating sections (20e330e); BOOM: Release v0.2.0 (be9239c); superdario: Add single-file WebAssembly build with browser saves (45be47c); budapestboardsim: Update README with safety advice and description clarification (2501891); liquidnote: fix(compile): add isDark to ToolbarGlassButton and BlockGlassButton scopes (613ad9f)</desc>
 <defs>
 <style>
 @font-face {
@@ -37,29 +37,29 @@ svg > text {
 <text x="34" y="38" font-size="12.5" fill="#d2c899" fill-opacity=".62">dyno@dynoPC ~ % cat /etc/now</text>
 <rect class="beam" x="249.0" y="27.2" width="1.6" height="13.5" fill="#d2c899" fill-opacity=".9"/>
 <line x1="34" x2="846" y1="58.0" y2="58.0" stroke="#d2c899" stroke-opacity="0.12"/>
-<text x="34" y="89" font-size="15.8" fill="#d2c899">BOOM</text>
-<text x="846" y="89" font-size="12.0" fill="#d2c899" fill-opacity=".45" text-anchor="end">2026-12-31</text>
-<text x="34" y="110" font-size="12.5" fill="#d2c899" fill-opacity=".42">be9239c</text>
-<text x="98.5" y="110" font-size="13.4" fill="#d2c899" fill-opacity=".82">Release v0.2.0</text>
+<text x="34" y="89" font-size="15.8" fill="#d2c899">dynodevv</text>
+<text x="846" y="89" font-size="12.0" fill="#d2c899" fill-opacity=".45" text-anchor="end">2027-01-01</text>
+<text x="34" y="110" font-size="12.5" fill="#d2c899" fill-opacity=".42">20e330e</text>
+<text x="98.5" y="110" font-size="13.4" fill="#d2c899" fill-opacity=".82">Rebuild profile README with terminal cards and auto-updating sections</text>
 <line x1="34" x2="846" y1="121.0" y2="121.0" stroke="#d2c899" stroke-opacity="0.08"/>
-<text x="34" y="145" font-size="15.8" fill="#d2c899">superdario</text>
-<text x="846" y="145" font-size="12.0" fill="#d2c899" fill-opacity=".45" text-anchor="end">2026-11-22</text>
-<text x="34" y="166" font-size="12.5" fill="#d2c899" fill-opacity=".42">45be47c</text>
-<text x="98.5" y="166" font-size="13.4" fill="#d2c899" fill-opacity=".82">Add single-file WebAssembly build with browser saves</text>
+<text x="34" y="145" font-size="15.8" fill="#d2c899">BOOM</text>
+<text x="846" y="145" font-size="12.0" fill="#d2c899" fill-opacity=".45" text-anchor="end">2026-12-31</text>
+<text x="34" y="166" font-size="12.5" fill="#d2c899" fill-opacity=".42">be9239c</text>
+<text x="98.5" y="166" font-size="13.4" fill="#d2c899" fill-opacity=".82">Release v0.2.0</text>
 <line x1="34" x2="846" y1="177.0" y2="177.0" stroke="#d2c899" stroke-opacity="0.08"/>
-<text x="34" y="201" font-size="15.8" fill="#d2c899">budapestboardsim</text>
-<text x="846" y="201" font-size="12.0" fill="#d2c899" fill-opacity=".45" text-anchor="end">2026-08-02</text>
-<text x="34" y="222" font-size="12.5" fill="#d2c899" fill-opacity=".42">2501891</text>
-<text x="98.5" y="222" font-size="13.4" fill="#d2c899" fill-opacity=".82">Update README with safety advice and description clarification</text>
+<text x="34" y="201" font-size="15.8" fill="#d2c899">superdario</text>
+<text x="846" y="201" font-size="12.0" fill="#d2c899" fill-opacity=".45" text-anchor="end">2026-11-22</text>
+<text x="34" y="222" font-size="12.5" fill="#d2c899" fill-opacity=".42">45be47c</text>
+<text x="98.5" y="222" font-size="13.4" fill="#d2c899" fill-opacity=".82">Add single-file WebAssembly build with browser saves</text>
 <line x1="34" x2="846" y1="233.0" y2="233.0" stroke="#d2c899" stroke-opacity="0.08"/>
-<text x="34" y="257" font-size="15.8" fill="#d2c899">liquidnote</text>
-<text x="846" y="257" font-size="12.0" fill="#d2c899" fill-opacity=".45" text-anchor="end">2026-06-07</text>
-<text x="34" y="278" font-size="12.5" fill="#d2c899" fill-opacity=".42">613ad9f</text>
-<text x="98.5" y="278" font-size="13.4" fill="#d2c899" fill-opacity=".82">fix(compile): add isDark to ToolbarGlassButton and BlockGlassButton scopes</text>
+<text x="34" y="257" font-size="15.8" fill="#d2c899">budapestboardsim</text>
+<text x="846" y="257" font-size="12.0" fill="#d2c899" fill-opacity=".45" text-anchor="end">2026-08-02</text>
+<text x="34" y="278" font-size="12.5" fill="#d2c899" fill-opacity=".42">2501891</text>
+<text x="98.5" y="278" font-size="13.4" fill="#d2c899" fill-opacity=".82">Update README with safety advice and description clarification</text>
 <line x1="34" x2="846" y1="289.0" y2="289.0" stroke="#d2c899" stroke-opacity="0.08"/>
-<text x="34" y="313" font-size="15.8" fill="#d2c899">mercury</text>
-<text x="846" y="313" font-size="12.0" fill="#d2c899" fill-opacity=".45" text-anchor="end">2026-05-24</text>
-<text x="34" y="334" font-size="12.5" fill="#d2c899" fill-opacity=".42">36f9a36</text>
-<text x="98.5" y="334" font-size="13.4" fill="#d2c899" fill-opacity=".82">fix: resolve compilation errors in CI build</text>
+<text x="34" y="313" font-size="15.8" fill="#d2c899">liquidnote</text>
+<text x="846" y="313" font-size="12.0" fill="#d2c899" fill-opacity=".45" text-anchor="end">2026-06-07</text>
+<text x="34" y="334" font-size="12.5" fill="#d2c899" fill-opacity=".42">613ad9f</text>
+<text x="98.5" y="334" font-size="13.4" fill="#d2c899" fill-opacity=".82">fix(compile): add isDark to ToolbarGlassButton and BlockGlassButton scopes</text>
 <rect x="0.5" y="0.5" width="879" height="359" fill="none" stroke="#d2c899" stroke-opacity=".14"/>
 </svg>
